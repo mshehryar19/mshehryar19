@@ -1,7 +1,7 @@
 # Hi, I'm Muhammad Shehryar Hussain 👋
 
 ### Assistant Software Manager & Backend Engineer
-I am an experienced Software Developer with over 4 years of expertise in software development, database management, and backend engineering. My focus lies in building high-performance applications and scalable CRM solutions.
+I am an experienced Software Developer with over 5 years of expertise in software development, database management, and backend engineering. My focus lies in building high-performance applications and scalable CRM solutions.
 
 ---
 
